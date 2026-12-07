@@ -31,13 +31,8 @@ The platform goes beyond basic social media analytics by providing personalized 
 - **Cover Image Analysis:** Uses a ResNet-18-based CNN to evaluate Instagram post and Reel covers.
 - **Model Evaluation:** Compares predictions against actual performance using time-based validation.
 
-### 4. Creator & Brand Collaboration
-- Creator-brand matching based on niche relevance and content similarity.
-- Brand discovery and collaboration applications.
-- Creator benchmarking for brands.
-- Portfolio generation based on high-performing content.
 
-### 5. Learning & Personalization
+### 4. Learning & Personalization
 - Maintains brand-voice memory for personalized content suggestions.
 - Learns from user feedback and content performance.
 - Provides explanations and confidence levels alongside recommendations.
@@ -122,10 +117,7 @@ SIGNL/
 │   ├── package.json
 │   └── vite.config.js
 │
-├── docs/
-│   ├── diagrams/
-│   └── model_evaluation.txt
-│
+
 └── README.md
 ```
 
